@@ -13,7 +13,8 @@ jobs:
         with:
           gradle-version: '8.7'
       - run: gradle build --stacktrace
+        working-directory: gettaroo-1.20.1-proyecto
       - uses: actions/upload-artifact@v4
         with:
           name: gettaroo-1.20.1
-          path: build/libs/*.jar
+          path: gettaroo-1.20.1-proyecto/build/libs/*.jar
