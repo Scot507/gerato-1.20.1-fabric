@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "getta.gettaroo.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ArmorFeatureRendererMixin",
+    "ClientPlayerEntityMixin",
+    "EnderPearlItemMixin",
+    "EntityMixin",
+    "EntityRenderDispatcherMixin",
+    "GameRendererMixin",
+    "HandledScreenMixin",
+    "InGameHudMixin",
+    "ItemEntityRendererMixin",
+    "KeyboardInputMixin",
+    "MinecraftClientMixin",
+    "MiningToolItemMixin",
+    "PlayerEntityMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
